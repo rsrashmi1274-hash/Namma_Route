@@ -1,0 +1,4 @@
+# Supabase project configuration
+
+[functions.google-traffic]
+verify_jwt = false

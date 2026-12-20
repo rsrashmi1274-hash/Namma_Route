@@ -1,0 +1,156 @@
+{
+  "city": "Bengaluru",
+  "country": "India",
+  "roads": [
+    {
+      "id": "R001",
+      "from": "Majestic",
+      "to": "Vijayanagar",
+      "fromLat": 12.9767,
+      "fromLng": 77.5713,
+      "toLat": 12.9719,
+      "toLng": 77.545,
+      "roadName": "Magadi Road"
+    },
+    {
+      "id": "R002",
+      "from": "Majestic",
+      "to": "KR Market",
+      "fromLat": 12.9767,
+      "fromLng": 77.5713,
+      "toLat": 12.9635,
+      "toLng": 77.5775,
+      "roadName": "JC Road"
+    },
+    {
+      "id": "R003",
+      "from": "Majestic",
+      "to": "Shivajinagar",
+      "fromLat": 12.9767,
+      "fromLng": 77.5713,
+      "toLat": 12.985,
+      "toLng": 77.605,
+      "roadName": "Kasturba Road"
+    },
+    {
+      "id": "R004",
+      "from": "KR Market",
+      "to": "Jayanagar",
+      "fromLat": 12.9635,
+      "fromLng": 77.5775,
+      "toLat": 12.925,
+      "toLng": 77.5838,
+      "roadName": "RV Road"
+    },
+    {
+      "id": "R005",
+      "from": "Jayanagar",
+      "to": "JP Nagar",
+      "fromLat": 12.925,
+      "fromLng": 77.5838,
+      "toLat": 12.9063,
+      "toLng": 77.5857,
+      "roadName": "100 Feet Road"
+    },
+    {
+      "id": "R006",
+      "from": "JP Nagar",
+      "to": "BTM Layout",
+      "fromLat": 12.9063,
+      "fromLng": 77.5857,
+      "toLat": 12.9166,
+      "toLng": 77.6101,
+      "roadName": "Bannerghatta Road"
+    },
+    {
+      "id": "R007",
+      "from": "BTM Layout",
+      "to": "Silk Board",
+      "fromLat": 12.9166,
+      "fromLng": 77.6101,
+      "toLat": 12.9177,
+      "toLng": 77.6233,
+      "roadName": "Hosur Road"
+    },
+    {
+      "id": "R008",
+      "from": "Silk Board",
+      "to": "HSR Layout",
+      "fromLat": 12.9177,
+      "fromLng": 77.6233,
+      "toLat": 12.9116,
+      "toLng": 77.6389,
+      "roadName": "Outer Ring Road"
+    },
+    {
+      "id": "R009",
+      "from": "HSR Layout",
+      "to": "Bellandur",
+      "fromLat": 12.9116,
+      "fromLng": 77.6389,
+      "toLat": 12.9304,
+      "toLng": 77.6784,
+      "roadName": "Outer Ring Road"
+    },
+    {
+      "id": "R010",
+      "from": "Bellandur",
+      "to": "Marathahalli",
+      "fromLat": 12.9304,
+      "fromLng": 77.6784,
+      "toLat": 12.9591,
+      "toLng": 77.6974,
+      "roadName": "Outer Ring Road"
+    },
+    {
+      "id": "R011",
+      "from": "Marathahalli",
+      "to": "Whitefield",
+      "fromLat": 12.9591,
+      "fromLng": 77.6974,
+      "toLat": 12.9698,
+      "toLng": 77.75,
+      "roadName": "Varthur Road"
+    },
+    {
+      "id": "R012",
+      "from": "Majestic",
+      "to": "Hebbal",
+      "fromLat": 12.9767,
+      "fromLng": 77.5713,
+      "toLat": 13.0358,
+      "toLng": 77.597,
+      "roadName": "Bellary Road"
+    },
+    {
+      "id": "R013",
+      "from": "Hebbal",
+      "to": "Yelahanka",
+      "fromLat": 13.0358,
+      "fromLng": 77.597,
+      "toLat": 13.1007,
+      "toLng": 77.5963,
+      "roadName": "Bellary Road"
+    },
+    {
+      "id": "R014",
+      "from": "Whitefield",
+      "to": "KR Puram",
+      "fromLat": 12.9698,
+      "fromLng": 77.75,
+      "toLat": 13.0075,
+      "toLng": 77.6959,
+      "roadName": "Whitefield Main Road"
+    },
+    {
+      "id": "R015",
+      "from": "KR Puram",
+      "to": "Marathahalli",
+      "fromLat": 13.0075,
+      "fromLng": 77.6959,
+      "toLat": 12.9591,
+      "toLng": 77.6974,
+      "roadName": "Old Airport Road"
+    }
+  ]
+}
